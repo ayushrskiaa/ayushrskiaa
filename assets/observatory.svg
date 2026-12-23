@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
-<title id="title">Ayush Kumar · Software Development Engineer</title>
+<title id="title">Ayush Kumar · Software Engineer at Rupeeflo</title>
 <defs>
   <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
   <linearGradient id="sky" x2="0" y2="1">
@@ -10,7 +10,14 @@
   <radialGradient id="glow"><stop stop-color="#ff9853"/><stop offset="1" stop-color="#ff7a51" stop-opacity="0"/></radialGradient>
   <path id="p" d="M0 -98L-7 -70 -4 -72 -13 -52 -7 -55 -18 -33 -11 -36 -23 -12 -15 -15 -25 0H25L15 -15 23 -12 11 -36 18 -33 7 -55 13 -52 4 -72 7 -70Z"/>
 </defs>
-<style>@media (prefers-reduced-motion:no-preference){.pulse{animation:twinkle 3s ease-in-out infinite alternate}.pulse:nth-child(odd){animation-delay:-2s}@keyframes twinkle{to{opacity:.28}}}</style>
+<style>@media (prefers-reduced-motion:no-preference){.pulse{animation:twinkle 3s ease-in-out infinite alternate}.pulse:nth-child(odd){animation-delay:-2s}@keyframes twinkle{to{opacity:.28}}}@media (prefers-reduced-motion:no-preference){
+.wave{transform-origin:950px 104px;animation:broadcast 4.8s ease-out infinite}
+.wave.b{animation-delay:-1.6s}.wave.c{animation-delay:-3.2s}
+@keyframes broadcast{0%{opacity:0;transform:scale(.48)}18%{opacity:.92}95%,100%{opacity:0;transform:scale(2.8)}}
+.meteor{animation:fall 8s ease-in-out infinite}
+.meteor.second{animation-delay:-3.5s;animation-duration:11s}
+@keyframes fall{0%{opacity:0;transform:translate(127px,-71px)}7%{opacity:1}18%,100%{opacity:0;transform:translate(-90px,50px)}}
+}</style>
 <g clip-path="url(#frame)">
 <g transform="translate(0 0)">
 <rect width="1200" height="360" fill="url(#sky)"/>
@@ -23,7 +30,15 @@
 </g>
 <rect width="1200" height="360" fill="url(#shade)"/>
 <g fill="#fff2d5"><path class="pulse" transform="translate(7 21)" d="M0 -6L1 0 6 1 1 2 0 7 -1 2 -6 1 -1 0Z"/><circle cx="874" cy="101" r="1.3" opacity="1.0"/><circle cx="706" cy="90" r="1.4" opacity="0.9"/><circle cx="501" cy="3" r="1.7" opacity="0.8"/><circle cx="859" cy="50" r="0.8" opacity="0.5"/><circle cx="685" cy="160" r="1.2" opacity="0.7"/><circle cx="104" cy="3" r="1.1" opacity="0.7"/><circle cx="460" cy="55" r="0.9" opacity="1.0"/><path class="pulse" transform="translate(839 203)" d="M0 -6L1 0 6 1 1 2 0 7 -1 2 -6 1 -1 0Z"/><circle cx="155" cy="57" r="1.1" opacity="0.6"/><circle cx="1006" cy="199" r="0.9" opacity="0.4"/><circle cx="676" cy="16" r="1.3" opacity="0.9"/><circle cx="1074" cy="152" r="1.0" opacity="0.8"/><circle cx="1178" cy="143" r="0.5" opacity="0.4"/><circle cx="872" cy="50" r="1.0" opacity="0.6"/><circle cx="981" cy="25" r="1.1" opacity="0.9"/><circle cx="779" cy="109" r="0.8" opacity="1.0"/><circle cx="466" cy="30" r="0.8" opacity="0.5"/><circle cx="1011" cy="3" r="1.0" opacity="0.6"/><circle cx="511" cy="36" r="1.3" opacity="0.4"/><circle cx="875" cy="1" r="0.8" opacity="0.8"/><circle cx="680" cy="213" r="0.9" opacity="0.9"/><circle cx="553" cy="23" r="0.8" opacity="1.0"/><circle cx="986" cy="165" r="0.6" opacity="0.6"/><path class="pulse" transform="translate(785 217)" d="M0 -6L1 0 6 1 1 2 0 7 -1 2 -6 1 -1 0Z"/><circle cx="63" cy="46" r="1.4" opacity="0.6"/><circle cx="476" cy="4" r="1.1" opacity="0.5"/><circle cx="642" cy="157" r="1.4" opacity="1.0"/><circle cx="792" cy="133" r="0.9" opacity="0.6"/><circle cx="912" cy="201" r="1.4" opacity="0.8"/><circle cx="822" cy="144" r="0.5" opacity="0.8"/><path class="pulse" transform="translate(806 96)" d="M0 -6L1 0 6 1 1 2 0 7 -1 2 -6 1 -1 0Z"/><circle cx="925" cy="104" r="0.5" opacity="0.9"/><circle cx="983" cy="139" r="1.3" opacity="0.8"/><circle cx="935" cy="199" r="0.7" opacity="1.0"/><circle cx="887" cy="173" r="0.8" opacity="0.6"/><circle cx="798" cy="216" r="1.7" opacity="0.5"/><circle cx="1020" cy="181" r="1.2" opacity="0.6"/><circle cx="857" cy="50" r="1.6" opacity="0.6"/><circle cx="594" cy="13" r="1.4" opacity="0.7"/><circle cx="197" cy="36" r="1.0" opacity="0.4"/><circle cx="772" cy="177" r="1.5" opacity="0.6"/><circle cx="709" cy="15" r="1.2" opacity="0.9"/><circle cx="930" cy="114" r="1.3" opacity="0.6"/><circle cx="1126" cy="102" r="0.7" opacity="0.5"/><circle cx="1008" cy="27" r="1.2" opacity="0.5"/><circle cx="993" cy="110" r="0.7" opacity="0.6"/><circle cx="324" cy="46" r="0.9" opacity="0.6"/><circle cx="669" cy="112" r="1.4" opacity="0.4"/><circle cx="912" cy="102" r="1.1" opacity="0.8"/><circle cx="1089" cy="30" r="0.5" opacity="0.9"/><circle cx="513" cy="30" r="1.2" opacity="0.6"/><circle cx="527" cy="6" r="1.6" opacity="0.8"/><circle cx="921" cy="147" r="1.5" opacity="0.5"/><circle cx="591" cy="22" r="0.5" opacity="1.0"/><circle cx="858" cy="67" r="1.2" opacity="0.7"/><circle cx="1176" cy="9" r="0.8" opacity="0.8"/><circle cx="1199" cy="211" r="0.5" opacity="0.5"/><circle cx="1026" cy="5" r="0.9" opacity="0.7"/><circle cx="774" cy="45" r="0.9" opacity="0.5"/></g>
-<path d="M651 118l99 -55 -96 57Z M1087 55l53 -27 -51 29Z" fill="#ffe1c6"/>
+<g fill="#ffe1c6">
+  <path class="meteor" d="M651 118l99 -55 -96 57Z"/>
+  <path class="meteor second" d="M1087 55l53 -27 -51 29Z"/>
+</g>
+<g stroke="#ffd39b" fill="none" stroke-width="2.5" stroke-linecap="round">
+  <path id="arc" class="wave" d="M916 89Q922 71 951 66"/>
+  <path class="wave b" d="M916 89Q922 71 951 66" opacity=".5"/>
+  <path class="wave c" d="M916 89Q922 71 951 66" opacity=".25"/>
+</g>
 <!-- Receiver, elevation mount and station -->
 <g fill="#0e1126" stroke="#0e1126">
   <path d="M961 279l26 -84h16l22 84h-13l-16 -62 -23 62Z"/>
@@ -46,7 +61,7 @@
   <path d="M0 91l11 10 -11 10m16 0h14" fill="none" stroke="#ff996c" stroke-width="4"/>
   <text x="46" y="108" font-family="Consolas,'Courier New',monospace" font-size="21" letter-spacing="3" fill="#ffb485">@ayushrskiaa</text>
   <text x="-4" y="202" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="92" letter-spacing="-3" fill="#fff9eb">Ayush Kumar</text>
-  <text y="254" font-family="Consolas,'Courier New',monospace" font-size="27" fill="#f2e6f6">Software Development Engineer</text>
+  <text y="254" font-family="Consolas,'Courier New',monospace" font-size="27" fill="#f2e6f6">Software Engineer at <tspan fill="#ffb485" font-weight="bold">Rupeeflo</tspan></text>
 </g>
 </g>
 </svg>

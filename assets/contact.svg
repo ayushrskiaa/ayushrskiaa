@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img" aria-labelledby="title">
+<title id="title">Collaboration &amp; Contact</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#10132b"/><stop offset=".48" stop-color="#1b1b3e"/><stop offset="1" stop-color="#88435e"/></linearGradient>
+<linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff0ca"/><stop offset=".35" stop-color="#ffaf87"/><stop offset="1" stop-color="#b54a79"/></linearGradient>
+<clipPath id="clip"><rect width="960" height="100" rx="14"/></clipPath>
+<clipPath id="planet"><circle r="54"/></clipPath>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.float{animation:float 3.2s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+.flow{animation:flow 2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-39}}
+}
+</style>
+<g clip-path="url(#clip)">
+<rect width="960" height="100" fill="url(#bg)"/>
+<g fill="#fff3dc"><circle cx="520" cy="85" r="1.8" opacity="0.6"/><circle cx="569" cy="93" r="1" opacity="0.7"/><circle cx="818" cy="10" r="1" opacity="0.3"/><circle cx="597" cy="5" r="1" opacity="0.8"/><circle cx="796" cy="84" r="1" opacity="0.3"/><circle cx="626" cy="35" r="1" opacity="0.7"/><circle cx="535" cy="17" r="1" opacity="0.7"/><circle cx="914" cy="69" r="1.8" opacity="0.3"/><circle cx="555" cy="61" r="1" opacity="0.8"/><circle cx="713" cy="43" r="1" opacity="0.3"/><circle cx="802" cy="1" r="1" opacity="0.6"/><circle cx="860" cy="9" r="1" opacity="0.6"/><circle cx="787" cy="70" r="1" opacity="0.9"/><circle cx="930" cy="7" r="1" opacity="0.2"/><circle cx="539" cy="1" r="1.8" opacity="0.8"/><circle cx="739" cy="38" r="1" opacity="0.8"/><circle cx="918" cy="6" r="1" opacity="0.9"/><circle cx="715" cy="97" r="1" opacity="0.5"/><circle cx="763" cy="79" r="1" opacity="0.5"/><circle cx="857" cy="39" r="1" opacity="0.7"/><circle cx="676" cy="52" r="1" opacity="0.3"/><circle cx="705" cy="96" r="1.8" opacity="0.3"/><circle cx="702" cy="59" r="1" opacity="0.3"/><circle cx="846" cy="66" r="1" opacity="0.3"/><circle cx="914" cy="43" r="1" opacity="0.4"/><circle cx="708" cy="60" r="1" opacity="0.5"/><circle cx="900" cy="83" r="1" opacity="0.8"/><circle cx="721" cy="60" r="1" opacity="0.4"/><circle cx="560" cy="90" r="1.8" opacity="0.3"/><circle cx="814" cy="87" r="1" opacity="0.7"/><circle cx="931" cy="53" r="1" opacity="0.7"/><circle cx="745" cy="18" r="1" opacity="0.2"/><circle cx="758" cy="2" r="1" opacity="0.3"/><circle cx="649" cy="96" r="1" opacity="0.4"/><circle cx="606" cy="48" r="1" opacity="0.8"/><circle cx="856" cy="14" r="1.8" opacity="0.6"/><circle cx="660" cy="15" r="1" opacity="0.8"/><circle cx="899" cy="89" r="1" opacity="0.3"/></g>
+<circle cx="880" cy="86" r="49" fill="url(#shine)"/>
+<path d="M580 100l81 -26 32 10 52 -19 62 19 40 -15 44 11 69 -42v62" fill="#662f58"/>
+<path d="M620 100l95 -14 37 6 47 -15 45 17 63 -23 21 6 32 -17v40" fill="#281c41"/>
+<path class="flow" d="M550 86C597 85 672 38 676 23C683 -2 604 41 656 64C702 85 746 60 777 46" fill="none" stroke="#ffe4cd" stroke-width="2.2" stroke-dasharray="6 7"/>
+<g class="float">
+<path d="M732 28L849 10 784 75 772 45Z" fill="#fff1d9"/>
+<path d="M772 45L849 10 789 53 766 68Z" fill="#ff976a"/>
+<path d="M766 68L789 53 784 75Z" fill="#b54864"/>
+<path d="M789 53L849 10 814 78Z" fill="#ffd2a8"/>
+</g>
+<rect x="26" y="27" width="48" height="46" rx="12" fill="#ffaf87" opacity=".12"/>
+<text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#ffaf87">05</text>
+<text x="96" y="62" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="-.8" font-weight="700" fill="#fffaf1">Collaboration &amp; Contact</text>
+</g>
+</svg>

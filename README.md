@@ -21,7 +21,14 @@ Pre-final year undergraduate at **IIIT Manipur**, passionate about building **fu
 | **DevOps** | Docker, AWS, CI/CD |
 
 ## `02` Professional Experience
+### Rupeeflo
+**Software Engineer** &nbsp; · &nbsp; `Feb 2026 – Current`
 
+- Production development workflows
+- Scalable architecture design
+- Code quality focus
+- Real-world engineering
+  
 ### Zener Maritime Solutions
 **Software Development Engineer Intern** &nbsp; · &nbsp; `May 2025 – Nov 2025`
 
@@ -38,13 +45,6 @@ Pre-final year undergraduate at **IIIT Manipur**, passionate about building **fu
 - Python analytics engine
 - Real-world data processing
 
-### Rupeeflo
-**Software Developer Intern** &nbsp; · &nbsp; `May 2025 – Nov 2025`
-
-- Production development workflows
-- Scalable architecture design
-- Code quality focus
-- Real-world engineering
 
 ### DataPlay
 **UI/UX Intern** &nbsp; · &nbsp; `Oct 2024 – Nov 2024`

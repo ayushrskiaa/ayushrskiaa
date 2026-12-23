@@ -14,12 +14,6 @@
 
 I build **full-stack applications** that scale. My work spans frontend performance, backend systems, and production infrastructure.
 
-| Core Expertise | Technologies & practices |
-| :--- | :--- |
-| **Frontend** | React, Next.js, Modern UI/UX |
-| **Backend** | Node.js, System Design, Databases |
-| **DevOps** | Docker, AWS, CI/CD |
-
 <p><a name="02-professional-experience" href="#02-professional-experience"><img width="100%" src="./assets/experience.svg" alt="Professional Experience" /></a></p>
 
 ### Rupeeflo

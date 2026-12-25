@@ -29,10 +29,10 @@
 <path d="M789 53L849 10 814 78Z" fill="#ffd2a8"/>
 </g>
 <rect x="26" y="27" width="48" height="46" rx="12" fill="#ffaf87" opacity=".12"/>
-<text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#ffaf87">05</text>
-<text x="96" y="62" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="-.8" font-weight="700" fill="#fffaf1">Collaboration &amp; Contact</text>
+<text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="20" font-weight="500" fill="#ffaf87">05</text>
+<text x="96" y="60" font-family="Arial,Helvetica,sans-serif" font-size="30" letter-spacing="0" font-weight="500" fill="#fffaf1">Collaboration &amp; Contact</text>
 </g>
 </svg>
-<text x="38" y="151" font-size="31" fill="#d7d9ef" font-weight="400" text-anchor="start">Open to collaborating on full-stack products, scalable</text>
-<text x="38" y="192" font-size="31" fill="#d7d9ef" font-weight="400" text-anchor="start">systems, and meaningful open-source projects.</text>
+<text x="38" y="151" font-size="28" fill="#d7d9ef" font-weight="400" text-anchor="start">Open to collaborating on full-stack products, scalable</text>
+<text x="38" y="192" font-size="28" fill="#d7d9ef" font-weight="400" text-anchor="start">systems, and meaningful open-source projects.</text>
 </svg>

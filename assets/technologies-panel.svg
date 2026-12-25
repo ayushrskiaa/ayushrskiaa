@@ -33,20 +33,20 @@
 </g></g>
 <g class="float"><path d="M766 31l-8 4 9 4m12 2 8 -12m11 2 9 4 -9 4" fill="none" stroke="#44256e" stroke-width="4" stroke-linecap="round"/></g>
 <rect x="26" y="27" width="48" height="46" rx="12" fill="#c8a1ff" opacity=".12"/>
-<text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#c8a1ff">03</text>
-<text x="96" y="62" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="-.8" font-weight="700" fill="#fffaf1">Tech Stack</text>
+<text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="20" font-weight="500" fill="#c8a1ff">03</text>
+<text x="96" y="60" font-family="Arial,Helvetica,sans-serif" font-size="30" letter-spacing="0" font-weight="500" fill="#fffaf1">Tech Stack</text>
 </g>
 </svg>
-<text x="38" y="158" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Languages</text>
-<text x="290" y="158" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">JavaScript, TypeScript, C++, Python</text>
-<path d="M38 180h884" stroke="#303354"/><text x="38" y="224" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Frontend</text>
-<text x="290" y="224" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">React, Next.js, Tailwind CSS</text>
-<path d="M38 246h884" stroke="#303354"/><text x="38" y="290" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Backend</text>
-<text x="290" y="290" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">Node.js, Express.js</text>
-<path d="M38 312h884" stroke="#303354"/><text x="38" y="356" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Databases</text>
-<text x="290" y="356" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">MongoDB, MySQL, Firebase</text>
-<path d="M38 378h884" stroke="#303354"/><text x="38" y="422" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Infrastructure</text>
-<text x="290" y="422" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">Docker, Kubernetes, AWS, Vercel</text>
-<path d="M38 444h884" stroke="#303354"/><text x="38" y="488" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Tools</text>
-<text x="290" y="488" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">Git, GitHub, Linux, Postman</text>
+<text x="38" y="158" font-size="26" fill="#d0afff" font-weight="500" text-anchor="start">Languages</text>
+<text x="290" y="158" font-size="27" fill="#d7d9ef" font-weight="400" text-anchor="start">JavaScript, TypeScript, C++, Python</text>
+<path d="M38 180h884" stroke="#303354"/><text x="38" y="224" font-size="26" fill="#d0afff" font-weight="500" text-anchor="start">Frontend</text>
+<text x="290" y="224" font-size="27" fill="#d7d9ef" font-weight="400" text-anchor="start">React, Next.js, Tailwind CSS</text>
+<path d="M38 246h884" stroke="#303354"/><text x="38" y="290" font-size="26" fill="#d0afff" font-weight="500" text-anchor="start">Backend</text>
+<text x="290" y="290" font-size="27" fill="#d7d9ef" font-weight="400" text-anchor="start">Node.js, Express.js</text>
+<path d="M38 312h884" stroke="#303354"/><text x="38" y="356" font-size="26" fill="#d0afff" font-weight="500" text-anchor="start">Databases</text>
+<text x="290" y="356" font-size="27" fill="#d7d9ef" font-weight="400" text-anchor="start">MongoDB, MySQL, Firebase</text>
+<path d="M38 378h884" stroke="#303354"/><text x="38" y="422" font-size="26" fill="#d0afff" font-weight="500" text-anchor="start">Infrastructure</text>
+<text x="290" y="422" font-size="27" fill="#d7d9ef" font-weight="400" text-anchor="start">Docker, Kubernetes, AWS, Vercel</text>
+<path d="M38 444h884" stroke="#303354"/><text x="38" y="488" font-size="26" fill="#d0afff" font-weight="500" text-anchor="start">Tools</text>
+<text x="290" y="488" font-size="27" fill="#d7d9ef" font-weight="400" text-anchor="start">Git, GitHub, Linux, Postman</text>
 </svg>

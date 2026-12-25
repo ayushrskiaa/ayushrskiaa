@@ -1,4 +1,4 @@
-<a href="https://www.ayushrskiaa.tech/"><img src="./assets/observatory.svg" width="100%" alt="Ayush Kumar — Software Engineer at Rupeeflo" /></a>
+<a href="https://portfolio-ayush-rskiaa.vercel.app/"><img src="./assets/observatory.svg" width="100%" alt="Ayush Kumar — Software Engineer at Rupeeflo" /></a>
 
 <p align="center">
   <strong><a href="https://www.ayushrskiaa.tech/">Portfolio ↗</a></strong> &nbsp; · &nbsp;

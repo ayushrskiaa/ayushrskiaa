@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img" aria-labelledby="title">
-<title id="title">Technologies &amp; Focus</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="527" viewBox="0 0 960 527" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#12152e"/><svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img" aria-labelledby="title">
+<title id="title">Tech Stack</title>
 <defs>
 <linearGradient id="bg"><stop stop-color="#10132b"/><stop offset=".48" stop-color="#1b1b3e"/><stop offset="1" stop-color="#453c85"/></linearGradient>
 <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff0ca"/><stop offset=".35" stop-color="#c8a1ff"/><stop offset="1" stop-color="#b54a79"/></linearGradient>
@@ -33,6 +34,19 @@
 <g class="float"><path d="M766 31l-8 4 9 4m12 2 8 -12m11 2 9 4 -9 4" fill="none" stroke="#44256e" stroke-width="4" stroke-linecap="round"/></g>
 <rect x="26" y="27" width="48" height="46" rx="12" fill="#c8a1ff" opacity=".12"/>
 <text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#c8a1ff">03</text>
-<text x="96" y="62" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="-.8" font-weight="700" fill="#fffaf1">Technologies &amp; Focus</text>
+<text x="96" y="62" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="-.8" font-weight="700" fill="#fffaf1">Tech Stack</text>
 </g>
+</svg>
+<text x="38" y="158" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Languages</text>
+<text x="290" y="158" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">JavaScript, TypeScript, C++, Python</text>
+<path d="M38 180h884" stroke="#303354"/><text x="38" y="224" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Frontend</text>
+<text x="290" y="224" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">React, Next.js, Tailwind CSS</text>
+<path d="M38 246h884" stroke="#303354"/><text x="38" y="290" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Backend</text>
+<text x="290" y="290" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">Node.js, Express.js</text>
+<path d="M38 312h884" stroke="#303354"/><text x="38" y="356" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Databases</text>
+<text x="290" y="356" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">MongoDB, MySQL, Firebase</text>
+<path d="M38 378h884" stroke="#303354"/><text x="38" y="422" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Infrastructure</text>
+<text x="290" y="422" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">Docker, Kubernetes, AWS, Vercel</text>
+<path d="M38 444h884" stroke="#303354"/><text x="38" y="488" font-size="29" fill="#d0afff" font-weight="700" text-anchor="start">Tools</text>
+<text x="290" y="488" font-size="30" fill="#d7d9ef" font-weight="400" text-anchor="start">Git, GitHub, Linux, Postman</text>
 </svg>

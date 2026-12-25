@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="686" viewBox="0 0 960 686" font-family="Arial,Helvetica,sans-serif">
+<rect width="100%" height="100%" rx="16" fill="#12152e"/><svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img" aria-labelledby="title">
 <title id="title">Professional Experience</title>
 <defs>
 <linearGradient id="bg"><stop stop-color="#10132b"/><stop offset=".48" stop-color="#1b1b3e"/><stop offset="1" stop-color="#713d73"/></linearGradient>
@@ -34,4 +35,20 @@
 <text x="50" y="58" text-anchor="middle" font-family="Consolas,monospace" font-size="22" font-weight="700" fill="#ff92a5">02</text>
 <text x="96" y="62" font-family="Arial,Helvetica,sans-serif" font-size="36" letter-spacing="-.8" font-weight="700" fill="#fffaf1">Professional Experience</text>
 </g>
+</svg>
+<path d="M54 155V603" stroke="#634467" stroke-width="3"/><style>@media(prefers-reduced-motion:no-preference){.live{animation:glow 2s ease-in-out infinite alternate}@keyframes glow{to{opacity:.14}}}</style><circle class="live" cx="54" cy="155" r="19" fill="#ff9fb3" opacity=".4"/><circle cx="54" cy="155" r="9" fill="#ff9fb3" stroke="#ff9fb3" stroke-width="4"/><text x="92" y="165" font-size="34" fill="#ff9fb3" font-weight="700" text-anchor="start">Rupeeflo</text>
+<text x="922" y="163" font-size="26" fill="#ff9fb3" font-weight="400" text-anchor="end">Jun 2026 – Present</text>
+<text x="92" y="206" font-size="29" fill="#d7d9ef" font-weight="400" text-anchor="start">Software Engineer · Full-time</text>
+<circle cx="54" cy="267" r="9" fill="#12152e" stroke="#ff9fb3" stroke-width="4"/><text x="92" y="277" font-size="34" fill="#fff8ec" font-weight="700" text-anchor="start">Rupeeflo</text>
+<text x="922" y="275" font-size="26" fill="#c5c5e0" font-weight="400" text-anchor="end">Feb 2026 – Jun 2026</text>
+<text x="92" y="318" font-size="29" fill="#d7d9ef" font-weight="400" text-anchor="start">Software Engineer Intern</text>
+<circle cx="54" cy="379" r="9" fill="#12152e" stroke="#ff9fb3" stroke-width="4"/><text x="92" y="389" font-size="34" fill="#fff8ec" font-weight="700" text-anchor="start">Zener Maritime Solutions</text>
+<text x="922" y="387" font-size="26" fill="#c5c5e0" font-weight="400" text-anchor="end">May 2025 – Nov 2025</text>
+<text x="92" y="430" font-size="29" fill="#d7d9ef" font-weight="400" text-anchor="start">Software Development Engineer Intern</text>
+<circle cx="54" cy="491" r="9" fill="#12152e" stroke="#ff9fb3" stroke-width="4"/><text x="92" y="501" font-size="34" fill="#fff8ec" font-weight="700" text-anchor="start">ISRO (NARL)</text>
+<text x="922" y="499" font-size="26" fill="#c5c5e0" font-weight="400" text-anchor="end">Nov 2024 – Jan 2025</text>
+<text x="92" y="542" font-size="29" fill="#d7d9ef" font-weight="400" text-anchor="start">Research Intern</text>
+<circle cx="54" cy="603" r="9" fill="#12152e" stroke="#ff9fb3" stroke-width="4"/><text x="92" y="613" font-size="34" fill="#fff8ec" font-weight="700" text-anchor="start">DataPlay</text>
+<text x="922" y="611" font-size="26" fill="#c5c5e0" font-weight="400" text-anchor="end">Oct 2024 – Nov 2024</text>
+<text x="92" y="654" font-size="29" fill="#d7d9ef" font-weight="400" text-anchor="start">UI/UX Intern</text>
 </svg>

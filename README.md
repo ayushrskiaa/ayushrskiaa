@@ -1,7 +1,7 @@
 <a href="https://portfolio-ayush-rskiaa.vercel.app/"><img src="./assets/observatory.svg" width="100%" alt="Ayush Kumar — Software Engineer at Rupeeflo" /></a>
 
 <p align="center">
-  <strong><a href="https://www.ayushrskiaa.tech/">Portfolio ↗</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://portfolio-ayush-rskiaa.vercel.app/">Portfolio ↗</a></strong> &nbsp; · &nbsp;
   <a href="#02-professional-experience">Experience</a> &nbsp; · &nbsp;
   <a href="#03-technologies--focus">Technologies</a> &nbsp; · &nbsp;
   <a href="https://github.com/ayushrskiaa?tab=repositories">Projects ↗</a> &nbsp; · &nbsp;
